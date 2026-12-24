@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>憨豆影视在线看免费版_高清影视免费观看入口_全集在线播放推荐</title>
+<meta name="description" content="憨豆影视在线看免费版提供高清影视免费观看入口，涵盖电影、剧集、综艺与纪录片，支持移动端流畅播放，按题材与年代快速筛选。">
+<meta name="keywords" content="憨豆影视在线看免费版,高清影视免费观看,全集在线播放,影视资源推荐">
+<meta name="theme-color" content="#123a5c">
+<link rel="preload" as="image" href="https://picsum.photos/seed/hdbean1/1200/700">
+<style>
+:root{
+  --brand:#123a5c;
+  --brand-2:#1a5c8f;
+  --accent:#e0a23c;
+  --accent-soft:#f6e3bd;
+  --ink:#152534;
+  --ink-2:#3b5468;
+  --line:#dde6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,58,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;letter-spacing:.5px;font-size:1.12rem;color:var(--brand);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(26,92,143,.3);
+}
+.logo span.logo-text small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:.3px}
+nav.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+nav.nav a:hover,nav.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;outline:none}
+nav.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2) inset}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .6rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf3fa;
+  background:
+    radial-gradient(1100px 480px at 82% -10%,rgba(224,162,60,.36),transparent 60%),
+    linear-gradient(150deg,#0d2b45 0%,#123a5c 48%,#1a5c8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://picsum.photos/seed/beanmovie/1200/700");
+  background-size:cover;background-position:center;
+  opacity:.16;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1rem,3vw,2.4rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#fff;font-size:.8rem;padding:.28rem .72rem;border-radius:999px;letter-spacing:.4px;
+}
+h1{
+  font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.34;margin:.9rem 0 .7rem;
+  font-weight:800;color:#fff;letter-spacing:.4px;
+}
+.hero p{color:#cfe1ef;font-size:clamp(.95rem,1.5vw,1.05rem);margin:0 0 1.4rem;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.4rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#2a1a00;box-shadow:0 8px 22px rgba(224,162,60,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(224,162,60,.42)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-panel{
+  background:rgba(9,28,45,.55);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel dl{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:0}
+.hero-panel dt{font-size:.76rem;color:#9fc1da;letter-spacing:.5px}
+.hero-panel dd{margin:.12rem 0 0;font-size:1.12rem;font-weight:700;color:#fff}
+
+/* Section 通用 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{margin-bottom:1.5rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;
+}
+h2{font-size:clamp(1.28rem,2.5vw,1.7rem);margin:.4rem 0 .5rem;font-weight:800;color:var(--brand);letter-spacing:.3px}
+h3{font-size:1.06rem;margin:0 0 .45rem;color:var(--ink);font-weight:700}
+.sec-head p{margin:0;color:var(--ink-2);max-width:70ch;font-size:.95rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .16s ease;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(18,92,143,.24)}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(26,92,143,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.82rem;opacity:.6}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d9e8}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe7f0}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,58,92,.86);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);line-height:1.65}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#6b849a;margin-top:auto;padding-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+  font-size:.78rem;padding:.22rem .58rem;color:var(--ink-2);transition:all .16s ease;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.mini-btn.liked{background:#fdeaea;border-color:#e88a8a;color:#c0392b}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.92rem;
+}
+
+/* 播放须知 双列 */
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;align-items:start}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:0 4px 16px rgba(18,58,92,.05);
+}
+.info-card h3{color:var(--brand)}
+.info-card p{margin:.2rem 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+.info-card ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2)}
+.info-card li{margin-bottom:.32rem}
+.quote{
+  border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:.6rem 0;
+  font-size:.92rem;color:var(--brand);
+}
+
+/* 榜单 */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;counter-reset:rk}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:box-shadow .2s ease,transform .2s ease;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.rank-no{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--accent-soft);color:#8a5a00;
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#2a1a00}
+.rank-item h3{font-size:.98rem;margin:0 0 .2rem}
+.rank-item p{margin:0;font-size:.85rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+details[open]{border-color:#bcd4e6;box-shadow:0 6px 18px rgba(18,58,92,.08)}
+summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:600;font-size:.96rem;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+details[open] summary::after{content:"－";transform:rotate(180deg)}
+summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:10px}
+.faq-body{padding:0 1.1rem .95rem;font-size:.9rem;color:var(--ink-2);line-height:1.75}
+
+/* 投稿弹窗 */
+.modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1rem}
+.modal.open{display:grid}
+.modal-mask{position:absolute;inset:0;background:rgba(10,26,42,.55);backdrop-filter:blur(3px)}
+.modal-box{
+  position:relative;background:#fff;border-radius:18px;width:min(520px,100%);
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(9,28,45,.32);border:1px solid var(--line);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{color:var(--brand);margin-bottom:.3rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 .9rem}
+.modal-box label{display:block;font-size:.82rem;color:var(--ink-2);margin:.7rem 0 .25rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fbfdff;
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(26,92,143,.13)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:none;background:transparent;font-size:1.15rem;
+  cursor:pointer;color:var(--ink-2);line-height:1;padding:.3rem;border-radius:8px;
+}
+.modal-close:hover{background:#eef4f9;color:var(--brand)}
+.modal-close:focus-visible{outline:2px solid var(--brand-2)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 10px 26px rgba(18,58,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+  display:grid;place-items:center;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff}
+.totop:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* footer */
+footer{background:#0d2b45;color:#bfd6e6;padding:2.2rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.4rem}
+.foot-grid h4{margin:0 0 .6rem;color:#fff;font-size:.95rem;letter-spacing:.5px}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a{color:#bfd6e6}
+.foot-grid a:hover{color:var(--accent)}
+.copy{border-top:1px solid rgba(255,255,255,.13);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fb0c8;font-size:.82rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-panel dl{grid-template-columns:repeat(4,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.95rem}
+  .nav-toggle{display:block}
+  nav.nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+    box-shadow:0 12px 24px rgba(18,58,92,.08);
+  }
+  nav.nav.open{max-height:340px}
+  nav.nav ul{flex-direction:column;padding:.5rem .9rem 1rem;gap:.1rem}
+  nav.nav a{border-radius:10px;padding:.6rem .7rem}
+  .hero-panel dl{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.9rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar-inner{position:relative}
+}
+@media (max-width:420px){
+  .hero-cta .btn{width:100%;justify-content:center}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="憨豆影视在线看免费版 首页">
+      <span class="logo-mark" aria-hidden="true">憨</span>
+      <span class="logo-text">憨豆影视在线看免费版<small>高清影视免费观看入口</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#guide">观看须知</a></li>
+        <li><a href="#ranking">口碑榜</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">● 2026 年 12 月 · 内容持续更新</span>
+          <h1>憨豆影视在线看免费版，让高清影视免费观看更从容</h1>
+          <p>我们以“憨豆影视在线看免费版”为核心，整理电影、剧集、综艺与纪录片资源，按题材与年代分类，帮助你在手机、平板和电脑上顺畅找到想看的片。页面加载轻量，选集路径清晰，随时随地打开即可浏览。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#featured">浏览精选片单</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button" aria-live="polite">分享给朋友</button>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="平台数据概览">
+          <dl>
+            <div><dt>在库影视</dt><dd>3,860+</dd></div>
+            <div><dt>题材分类</dt><dd>18 类</dd></div>
+            <div><dt>移动端适配</dt><dd>100%</dd></div>
+            <div><dt>每日更新</dt><dd>约 46 部</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Featured</span>
+        <h2>精选片单：憨豆影视在线看免费版推荐内容</h2>
+        <p>下方片单按题材标签整理，支持关键词搜索与标签筛选。收藏与点赞状态会在本页即时保留，方便你稍后继续挑选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或题材，如「都市」「悬疑」" aria-label="搜索片单">
+        </div>
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="电影" type="button">电影</button>
+        <button class="chip" data-tag="剧集" type="button">剧集</button>
+        <button class="chip" data-tag="综艺" type="button">综艺</button>
+        <button class="chip" data-tag="纪录" type="button">纪录片</button>
+      </div>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>观看须知与资源挑选逻辑</h2>
+        <p>想要更高效地使用憨豆影视在线看免费版，可以先了解页面组织方式，再结合自身设备与网络情况挑选合适内容。</p>
+      </div>
+      <div class="two-col">
+        <article class="info-card">
+          <h3>如何在页面里快速定位</h3>
+          <p>关键词检索会同时匹配片名、题材与简介，输入两个字即可触发过滤，例如输入“都市”可筛出全部都市题材条目。</p>
+          <ul>
+            <li>先点标签缩小范围，再用搜索框精确查找</li>
+            <li>卡片右上角的时间标注代表内容整理日期</li>
+            <li>点击“收藏”后，按钮会变为已收藏状态，便于回看</li>
+            <li>点击“点赞”可记录你的偏好，计数会实时变化</li>
+          </ul>
+          <p class="quote">建议优先选择标注“高清修复”“多版本可选”的条目，播放体验通常更稳定。</p>
+        </article>
+        <article class="info-card">
+          <h3>设备与网络建议</h3>
+          <p>页面采用响应式布局与弹性图片，在 768px 以下会自动切换为单列卡片，移动端浏览更省力。</p>
+          <ul>
+            <li>手机端建议连接 5GHz 无线网络，减少缓冲等待</li>
+            <li>平板横屏时，片单会呈现双列到三列的自适应网格</li>
+            <li>电脑端可使用浏览器全屏，获得更沉浸的观看视角</li>
+            <li>若页面加载缓慢，可尝试刷新或更换网络环境</li>
+          </ul>
+          <p>我们不提供任何下载文件，仅做内容索引与观看体验优化，片源信息以各条目说明为准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ranking</span>
+        <h2>本周口碑榜：高完成度作品简评</h2>
+        <p>榜单依据近 7 天页内收藏与点赞反馈综合排序，内容均为平台整理的口碑参考。</p>
+      </div>
+      <div class="rank-list">
+        <article class="rank-item">
+          <div class="rank-no">1</div>
+          <div><h3>《长街灯火》剧集</h3><p>都市群像叙事干净利落，40 集篇幅节奏稳定，是本周收藏增速最快的条目。</p></div>
+        </article>
+        <article class="rank-item">
+          <div class="rank-no">2</div>
+          <div><h3>《山脊之下》纪录片</h3><p>自然与人文双线并行，画面质感突出，适合大屏观看。</p></div>
+        </article>
+        <article class="rank-item">
+          <div class="rank-no">3</div>
+          <div><h3>《第七号站台》电影</h3><p>悬疑氛围铺陈克制，结局反转不落俗套，120 分钟全程无冷场。</p></div>
+        </article>
+        <article class="rank-item">
+          <div class="rank-no">4</div>
+          <div><h3>《厨房夜话》综艺</h3><p>轻量治愈向聊天节目，单集 35 分钟，通勤时段观看刚好。</p></div>
+        </article>
+        <article class="rank-item">
+          <div class="rank-no">5</div>
+          <div><h3>《旧城回声》电影</h3><p>小成本现实题材，表演自然，适合喜欢安静叙事的观众。</p></div>
+        </article>
+        <article class="rank-item">
+          <div class="rank-no">6</div>
+          <div><h3>《云端课堂》纪录片</h3><p>记录教育改革实践，信息密度高，适合家长与学生共同观看。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>以下是使用憨豆影视在线看免费版过程中被问得最多的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这个页面提供的是什么内容？</summary>
+          <div class="faq-body">本页是围绕“憨豆影视在线看免费版”整理的内容导航与片单推荐页，按题材给出条目简介、更新日期与观看建议，方便用户快速了解内容方向后再做选择。</div>
+        </details>
+        <details>
+          <summary>搜索和筛选结果为什么会变化？</summary>
+          <div class="faq-body">搜索框会同时匹配片名、题材和简介文字；标签按钮用于限定内容类型。两者可以组合使用，例如先选“剧集”再输入“都市”，页面会即时给出符合条件的结果，没有匹配时会出现提示说明。</div>
+        </details>
+        <details>
+          <summary>点赞与收藏的数据会保留吗？</summary>
+          <div class="faq-body">在当前浏览会话内，点赞与收藏的按钮状态与计数会即时变化并保留，便于连续挑选；关闭页面后状态会重置，属于本页的轻交互设计。</div>
+        </details>
+        <details>
+          <summary>手机访问页面卡顿怎么办？</summary>
+          <div class="faq-body">页面图片采用延迟加载与自适应尺寸，若仍有卡顿，可检查是否处于弱网环境，或改用 5GHz 无线网络；也可以切换浏览器的无痕模式，排除缓存干扰。</div>
+        </details>
+        <details>
+          <summary>如何向我们反馈片单错误或推荐内容？</summary>
+          <div class="faq-body">点击页面的“投稿与反馈”按钮，填写片名与说明即可提交。我们会按周期整理反馈内容，用于优化片单排序与简介准确性。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap two-col">
+      <article class="info-card">
+        <h3>关于憨豆影视在线看免费版</h3>
+        <p>我们专注做一件事：把分散的影视信息整理成清晰、可检索、适配多端的页面。团队每天更新片单与简介，让“找片”这件事变得简单，也让高清影视免费观看的浏览过程更有秩序。</p>
+        <p>内容以简介、题材、更新日期和观看建议为主，力求信息准确、表述克制，不做夸张宣传。</p>
+      </article>
+      <article class="info-card">
+        <h3>联系与投稿</h3>
+        <p>如果你发现简介有误，或想推荐一部值得加入片单的作品，欢迎通过下方入口提交。</p>
+        <p>合作邮箱：hello@hdbean.example<br>工作时间：周一至周五 09:30–18:00</p>
+        <button class="btn btn-primary" id="openModal" type="button" style="background:var(--brand);color:#fff;box-shadow:none">投稿与反馈</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>憨豆影视在线看免费版</h4>
+        <p>围绕高清影视免费观看与全集在线播放整理的内容导航页，适配手机、平板与桌面设备，帮助你更快找到想看的题材。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#guide">观看须知</a></li>
+          <li><a href="#ranking">本周口碑榜</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li><a href="#contact">内容纠错</a></li>
+          <li><a href="#contact">片单推荐</a></li>
+          <li><a href="#guide">设备适配</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 憨豆影视在线看免费版 · 内容整理与推荐</span>
+      <span>本页仅提供影视信息索引与浏览指引</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-mask" data-close="1"></div>
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭窗口">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p>填写片名与说明，我们会纳入每周的片单整理与纠错。</p>
+    <label for="fName">片名 / 主题</label>
+    <input id="fName" type="text" placeholder="例如：悬疑类电影推荐">
+    <label for="fMsg">补充说明</label>
+    <textarea id="fMsg" rows="3" placeholder="可说明题材、年份或补充建议"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel" style="border-color:var(--line);color:var(--ink-2);background:#fff">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"憨豆影视在线看免费版",
+  "url":"https://www.hdbean.example/",
+  "description":"憨豆影视在线看免费版提供高清影视免费观看入口与全集在线播放推荐，按题材分类并可快速筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"憨豆影视在线看免费版",
+    "email":"hello@hdbean.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.hdbean.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var items = [
+    {t:"长街灯火",tag:"剧集",genre:"都市",date:"2026-12-20",img:"https://picsum.photos/seed/beanA/640/400",desc:"四十集都市群像剧，讲述三代人在同一条老街上经营与生活的故事，节奏稳定，人物关系清晰。"},
+    {t:"山脊之下",tag:"纪录",genre:"自然",date:"2026-12-19",img:"https://picsum.photos/seed/beanB/640/400",desc:"历时两年拍摄的自然纪录作品，横跨高原与河谷，画面质感出色，适合大屏静心观看。"},
+    {t:"第七号站台",tag:"电影",genre:"悬疑",date:"2026-12-18",img:"https://picsum.photos/seed/beanC/640/400",desc:"一桩发生在雨夜的失踪事件，把三位陌生人联系在一起，反转设计克制而有层次。"},
+    {t:"厨房夜话",tag:"综艺",genre:"生活",date:"2026-12-17",img:"https://picsum.photos/seed/beanD/640/400",desc:"每集邀请一位嘉宾边做饭边聊天，氛围松散治愈，单集约三十五分钟，通勤时段观看正合适。"},
+    {t:"旧城回声",tag:"电影",genre:"现实",date:"2026-12-16",img:"https://picsum.photos/seed/beanE/640/400",desc:"小成本现实题材作品，镜头语言安静，讲述一位修表匠与旧邻居的重逢，表演自然不刻意。"},
+    {t:"云端课堂",tag:"纪录",genre:"教育",date:"2026-12-15",img:"https://picsum.photos/seed/beanF/640/400",desc:"记录多所学校的教学改革实践，信息密度高，观点表达清晰，适合家长与学生共同观看。"},
+    {t:"潮汐以北",tag:"剧集",genre:"悬疑",date:"2026-12-14",img:"https://picsum.photos/seed/beanG/640/400",desc:"海岛小镇背景的悬疑剧集，二十四集短剧节奏，线索埋设细密，适合连续追看。"},
+    {t:"凌晨便利店",tag:"电影",genre:"都市",date:"2026-12-13",img:"https://picsum.photos/seed/beanH/640/400",desc:"以一个夜间营业的便利店为舞台，串起六个小人物的夜晚，温和幽默不失锋芒。"},
+    {t:"万里同行",tag:"综艺",genre:"旅行",date:"2026-12-12",img:"https://picsum.photos/seed/beanI/640/400",desc:"六位嘉宾共同完成一段长途自驾旅程，路线设计有新意，剪辑节奏轻快。"},
+    {t:"工匠笔记",tag:"纪录",genre:"人文",date:"2026-12-11",img:"https://picsum.photos/seed/beanJ/640/400",desc:"走访十二位手工艺人，记录传统技艺的当代处境，解说克制，镜头耐心。"},
+    {t:"雪线之上",tag:"电影",genre:"冒险",date:"2026-12-10",img:"https://picsum.photos/seed/beanK/640/400",desc:"登山题材剧情片，实景拍摄比例高，对环境与人心的描写都足够扎实。"},
+    {t:"明日剧目",tag:"剧集",genre:"生活",date:"2026-12-09",img:"https://picsum.photos/seed/beanL/640/400",desc:"一家小剧场十年经营记，讲述一群人的坚持与妥协，台词细腻，人物立体。"}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag = 'all';
+
+  function render(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var html = '';
+    var shown = 0;
+    items.forEach(function(it, idx){
+      var matchTag = currentTag === 'all' || it.tag === currentTag;
+      var text = (it.t + it.genre + it.desc + it.tag).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        shown++;
+        html += '<article class="card" data-tag="' + it.tag + '">'
+          + '<div class="card-media"><img src="' + it.img + '" alt="《' + it.t + '》' + it.genre + '题材' + it.tag + '剧照" loading="lazy" width="640" height="400">'
+          + '<span class="tag">' + it.tag + ' · ' + it.genre + '</span></div>'
+          + '<div class="card-body"><h3>《' + it.t + '》</h3><p>' + it.desc + '</p>'
+          + '<div class="card-meta"><span>整理日期 ' + it.date + '</span>'
+          + '<span><button class="mini-btn like-btn" type="button" data-idx="' + idx + '" aria-label="点赞 ' + it.t + '">赞 <span class="like-num">' + (12 + idx * 3) + '</span></button> '
+          + '<button class="mini-btn save-btn" type="button" data-idx="' + idx + '" aria-label="收藏 ' + it.t + '">收藏</button></span></div>'
+          + '</div></article>';
+      }
+    });
+    if(shown === 0){
+      html = '<div class="empty-hint">没有找到匹配内容，试试更换标签，或输入“都市”“悬疑”“纪录”等关键词。</div>';
+    }
+    grid.innerHTML = html;
+  }
+
+  searchInput.addEventListener('input', render);
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentTag = c.getAttribute('data-tag');
+      render();
+    });
+  });
+
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  render();
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Toast
+  var toastTimer;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('链接已复制，分享给朋友吧');
+      }).catch(function(){
+        showToast('请复制地址栏链接分享给朋友');
+      });
+    }else{
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('fName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target.getAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    if(!name){
+      showToast('请先填写片名或主题');
+      return;
+    }
+    closeModal();
+    document.getElementById('fName').value = '';
+    document.getElementById('fMsg').value = '';
+    showToast('提交成功，感谢你的反馈');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
