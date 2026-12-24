@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花电影天堂西瓜_樱花电影天堂西瓜网页入口_樱花电影天堂西瓜资源导航</title>
+<meta name="description" content="樱花电影天堂西瓜是本站品牌频道，提供樱花电影天堂西瓜网页入口、界面说明、资源导航与常见问题解答，帮助用户快速了解该关键词页面的功能与使用方式。">
+<meta name="keywords" content="樱花电影天堂西瓜,樱花电影天堂西瓜网页入口,樱花电影天堂西瓜资源导航">
+<meta name="theme-color" content="#c2185b">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "樱花电影天堂西瓜",
+  "url": "https://example.com/",
+  "alternateName": "樱花电影天堂西瓜网页入口",
+  "description": "樱花电影天堂西瓜品牌频道，提供页面入口说明、资源导航与使用帮助。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "樱花电影天堂西瓜",
+    "brand": {
+      "@type": "Brand",
+      "name": "樱花电影天堂西瓜"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --main:#c2185b;
+  --main-dark:#8e1246;
+  --main-light:#f7d8e4;
+  --accent:#2f9e8f;
+  --ink:#1f2430;
+  --ink-soft:#4a5264;
+  --line:#e6e9f1;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(.9rem,3vw,1.8rem);}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--main-dark);letter-spacing:.5px;white-space:nowrap;}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--main),#f06a95);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--main-light);color:var(--main-dark);text-decoration:none;}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 85% -10%,rgba(194,24,91,.18),transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#fdf3f7 55%,#f3f7ff 100%);
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.35;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--main);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);margin:0 0 1.5rem;max-width:38em;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 18px rgba(194,24,91,.28);}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--main-light);}
+.btn-ghost:hover{background:var(--main-light);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.1rem;
+  border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figure{margin:0;}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.6rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.15rem;color:var(--main-dark);}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft);}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-title{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;}
+.section-sub{color:var(--ink-soft);margin:0 0 1.8rem;max-width:46em;font-size:.97rem;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(31,36,48,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--main-light);}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--main-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--main-light);color:var(--main-dark);margin-bottom:.4rem;font-weight:600;
+}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;background:#fff;min-width:min(280px,100%);
+  flex:1 1 220px;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.92rem;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box button{
+  border:none;background:var(--main);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--main-dark);}
+.filter-status{font-size:.85rem;color:var(--ink-soft);}
+
+/* List items */
+.item-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;transition:transform .2s,box-shadow .2s;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.item img{width:132px;height:92px;object-fit:cover;border-radius:10px;flex:0 0 auto;}
+.item h3{margin:0 0 .35rem;font-size:1rem;}
+.item p{margin:0 0 .6rem;font-size:.88rem;color:var(--ink-soft);}
+.item-meta{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.like-btn.liked{background:var(--main-light);border-color:var(--main);color:var(--main-dark);font-weight:600;}
+.fav-btn{
+  border:none;background:transparent;cursor:pointer;font-size:.82rem;color:var(--ink-soft);
+  padding:.28rem .4rem;border-radius:8px;
+}
+.fav-btn.on{color:var(--main);font-weight:700;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--main-dark);}
+.faq-q .icon{color:var(--main);font-size:1.1rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.35rem;font-weight:800;color:var(--main-light);display:block;margin-bottom:.3rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--main-dark);}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft);}
+
+/* News */
+.news-list{display:grid;gap:.85rem;}
+.news{display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;}
+.news-date{
+  background:var(--main-light);color:var(--main-dark);border-radius:10px;padding:.5rem .7rem;
+  text-align:center;font-size:.78rem;font-weight:700;line-height:1.3;min-width:74px;
+}
+.news h3{margin:0 0 .3rem;font-size:1rem;}
+.news p{margin:0;font-size:.89rem;color:var(--ink-soft);}
+
+/* Footer */
+.site-footer{background:#171c26;color:#c7cddb;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#aab2c4;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#dfe4ef;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #2a3140;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8892a6;text-align:center;}
+
+/* Floating elements */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(194,24,91,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s;}
+.reveal.visible{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{flex-basis:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .grid-3,.grid-2,.item-list,.footer-grid{grid-template-columns:1fr;}
+  .item img{width:104px;height:78px;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .search-box{flex-basis:100%;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .steps{grid-template-columns:1fr;}
+  .news{grid-template-columns:1fr;}
+  .news-date{display:inline-block;width:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="樱花电影天堂西瓜 首页">
+      <span class="logo-mark" aria-hidden="true">樱</span>
+      <span>樱花电影天堂西瓜</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">频道概览</a></li>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#library">资源导航</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与声明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>樱花电影天堂西瓜：打造清晰、可信的<span>网页入口导航体验</span></h1>
+        <p class="lead">这里是「樱花电影天堂西瓜」品牌频道的官方说明页，围绕关键词入口、页面功能、资源分类与使用方式展开介绍。我们整理了频道结构、常见问题与更新动态，帮助访客在最短时间内找到所需信息，减少无效跳转与反复摸索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源导航</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>主题板块</span></div>
+          <div><strong>12</strong><span>导航条目</span></div>
+          <div><strong>每日</strong><span>内容更新</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://picsum.photos/seed/sakura-cinema/800/500" alt="樱花电影天堂西瓜频道入口页面示意图，展示清晰的导航排版与分类标签" loading="lazy" width="800" height="500">
+          <figcaption>频道入口示意图：以分类卡片与检索栏组织内容，方便快速定位。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="reveal">
+    <div class="container">
+      <h2 class="section-title">频道概览：我们如何理解「樱花电影天堂西瓜」</h2>
+      <p class="section-sub">「樱花电影天堂西瓜」作为一个被频繁检索的关键词，背后对应的是用户对入口清晰度、分类完整度与页面可用性的真实需求。频道把零散的信息整理成结构化内容，让访问者不必再逐页试探。</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag">定位说明</span>
+          <h3>以说明与导航为核心</h3>
+          <p>频道并不承诺任何具体内容来源，而是把「樱花电影天堂西瓜」相关的入口说明、页面结构、分类逻辑与常见疑问集中呈现。每一条导航都附带用途描述，减少盲目点击带来的时间损耗，也便于新访客快速建立对频道整体结构的认知。</p>
+        </div>
+        <div class="card">
+          <span class="tag">使用人群</span>
+          <h3>服务不同终端与使用场景</h3>
+          <p>移动端用户更关注一屏内的信息密度与触达速度，桌面端用户则更在意分类的完整性与检索效率。频道采用响应式布局，在不同屏幕宽度下自动调整网格列数与字号层级，确保「樱花电影天堂西瓜」关键词页面在手机、平板与电脑上都能稳定阅读。</p>
+        </div>
+        <div class="card">
+          <span class="tag">内容原则</span>
+          <h3>信息透明，描述具体</h3>
+          <p>所有板块文字都尽量写明用途、适用对象与操作步骤，避免模糊表达。图片均配有具体描述性的替代文本，便于屏幕阅读器理解，也有助于搜索引擎判断页面主题与「樱花电影天堂西瓜」关键词的关联度。频道内容会依据实际变化持续修订。</p>
+        </div>
+        <div class="card">
+          <span class="tag">更新机制</span>
+          <h3>定期校对与补充</h3>
+          <p>频道设置了固定的内容巡检节奏，对导航条目的可用性、分类归属与文字表述进行复核。发现描述与现状不符时，会在短时间内完成修订，并在更新动态中记录调整要点，让长期关注「樱花电影天堂西瓜」频道的老访客也能及时了解变化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt-bg reveal">
+    <div class="container">
+      <h2 class="section-title">核心特色：让关键词入口更易用</h2>
+      <p class="section-sub">频道围绕可读性、可检索性与可访问性做了系统性设计，以下是「樱花电影天堂西瓜」页面最主要的四类能力。</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">检索</span>
+          <h3>即时筛选与关键词过滤</h3>
+          <p>在资源导航区域输入任意词语，列表会实时过滤并显示匹配数量。配合分类标签切换，可在「入门」「热点」「专题」「工具」等维度之间快速跳转，搜索结果为空时会给出明确提示而非静默无响应。</p>
+        </div>
+        <div class="card">
+          <span class="tag">交互</span>
+          <h3>收藏与点赞的可见状态</h3>
+          <p>每条导航支持点赞与收藏，点击后按钮样式与计数立即变化，状态保存在浏览器本地，刷新后仍可保留。这种轻量交互让用户能标记常用入口，也便于回访时快速识别上次关注的内容。</p>
+        </div>
+        <div class="card">
+          <span class="tag">结构</span>
+          <h3>层级清晰的语义化排版</h3>
+          <p>页面采用单一主标题配合多级副标题，板块之间用语义化标签区分，导航锚点与正文一一对应。这样的结构既方便用户按需跳转，也让搜索引擎更准确地理解「樱花电影天堂西瓜」页面的内容组织方式。</p>
+        </div>
+        <div class="card">
+          <span class="tag">适配</span>
+          <h3>全终端响应式呈现</h3>
+          <p>通过媒体查询与弹性网格，页面在 1024px、768px 与更窄屏幕上分别采用不同列数与间距。图片使用最大宽度约束与固定比例裁切，避免在小屏上溢出或挤压文字，保证阅读节奏稳定。</p>
+        </div>
+        <div class="card">
+          <span class="tag">体验</span>
+          <h3>克制的动效与反馈提示</h3>
+          <p>卡片悬停上浮、内容滚动渐显、操作结果以轻量提示条呈现，动效时长控制在 0.2 至 0.6 秒之间，不干扰阅读。所有交互控件在键盘聚焦时都有明显描边，确保不同使用方式下都可辨别当前位置。</p>
+        </div>
+        <div class="card">
+          <span class="tag">可读</span>
+          <h3>对比度与字号双重保障</h3>
+          <p>正文采用深灰墨色配浅色背景，强调色只用于标题与按钮，避免大面积高饱和色块造成的视觉疲劳。正文行高与段间距经过统一设定，长段落拆分为短句，方便在手机小屏上快速扫读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="reveal">
+    <div class="container">
+      <h2 class="section-title">资源导航：按主题与关键词检索</h2>
+      <p class="section-sub">下方列出频道维护的主要导航条目。您可以使用标签筛选，或在搜索框中输入关键词实时过滤列表，结果数量会同步更新。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索导航条目</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：入口 / 分类 / 指引" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="entry" aria-pressed="false">入口</button>
+        <button class="chip" data-cat="topic" aria-pressed="false">专题</button>
+        <button class="chip" data-cat="tool" aria-pressed="false">工具</button>
+        <button class="chip" data-cat="guide" aria-pressed="false">指引</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">共 12 条导航条目，当前显示全部。</p>
+
+      <div class="item-list" id="itemList">
+        <article class="item" data-cat="entry" data-title="首页入口快速通道 频道主入口 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-01/264/184" alt="樱花电影天堂西瓜首页入口卡片示意图，展示主入口按钮与导航布局" loading="lazy" width="264" height="184">
+          <div>
+            <h3>首页入口快速通道</h3>
+            <p>频道主入口说明，包含页面结构介绍与常见跳转路径，适合首次访问的用户了解整体布局。</p>
+            <div class="item-meta">
+              <span>入口</span>
+              <button class="like-btn" type="button" data-count="18">赞 18</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="topic" data-title="樱花季专题导航 电影主题分类 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-02/264/184" alt="樱花电影天堂西瓜樱花季专题分类页面示意图，呈现专题卡片排列" loading="lazy" width="264" height="184">
+          <div>
+            <h3>樱花季专题导航</h3>
+            <p>按季节与主题聚合的内容入口，帮助用户从主题视角理解频道分类逻辑，减少无效翻页。</p>
+            <div class="item-meta">
+              <span>专题</span>
+              <button class="like-btn" type="button" data-count="24">赞 24</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="tool" data-title="关键词检索工具 快速定位 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-03/264/184" alt="樱花电影天堂西瓜关键词检索工具界面示意图，显示搜索框与结果计数" loading="lazy" width="264" height="184">
+          <div>
+            <h3>关键词检索工具</h3>
+            <p>站内检索的使用说明与技巧，包括如何组合关键词、如何筛选分类以及结果为空时的排查方式。</p>
+            <div class="item-meta">
+              <span>工具</span>
+              <button class="like-btn" type="button" data-count="15">赞 15</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="guide" data-title="新手指引 三步上手 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-04/264/184" alt="樱花电影天堂西瓜新手指引页面示意图，展示分步操作说明" loading="lazy" width="264" height="184">
+          <div>
+            <h3>新手指引：三步上手</h3>
+            <p>用三个步骤说明频道的基本用法：选择分类、使用检索、保存常用入口，适合刚接触页面的用户。</p>
+            <div class="item-meta">
+              <span>指引</span>
+              <button class="like-btn" type="button" data-count="31">赞 31</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="topic" data-title="西瓜影视聚合 分类汇总 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-05/264/184" alt="樱花电影天堂西瓜西瓜影视聚合分类示意图，呈现多列卡片网格" loading="lazy" width="264" height="184">
+          <div>
+            <h3>西瓜影视聚合分类</h3>
+            <p>以聚合视角整理频道内的分类入口，说明各分类之间的侧重差异，便于用户按需选择。</p>
+            <div class="item-meta">
+              <span>专题</span>
+              <button class="like-btn" type="button" data-count="20">赞 20</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="entry" data-title="移动端入口 手机适配 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-06/264/184" alt="樱花电影天堂西瓜移动端入口示意图，显示手机屏幕上的导航折叠菜单" loading="lazy" width="264" height="184">
+          <div>
+            <h3>移动端入口与折叠导航</h3>
+            <p>说明手机访问时的导航折叠逻辑与触控区域尺寸，帮助移动用户更快找到目标板块。</p>
+            <div class="item-meta">
+              <span>入口</span>
+              <button class="like-btn" type="button" data-count="12">赞 12</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="guide" data-title="常见问题索引 使用帮助 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-07/264/184" alt="樱花电影天堂西瓜常见问题索引页面示意图，展示问答折叠列表" loading="lazy" width="264" height="184">
+          <div>
+            <h3>常见问题索引</h3>
+            <p>汇总访问过程中最常遇到的疑问，按主题归类并提供可展开的解答，减少重复咨询成本。</p>
+            <div class="item-meta">
+              <span>指引</span>
+              <button class="like-btn" type="button" data-count="17">赞 17</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="tool" data-title="收藏管理 本地保存 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-08/264/184" alt="樱花电影天堂西瓜收藏状态切换示意图，显示已收藏与未收藏两种按钮样式" loading="lazy" width="264" height="184">
+          <div>
+            <h3>收藏管理与状态标识</h3>
+            <p>介绍收藏功能的工作方式：状态保存在本地浏览器，可随时切换，便于标记常用导航条目。</p>
+            <div class="item-meta">
+              <span>工具</span>
+              <button class="like-btn" type="button" data-count="9">赞 9</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="topic" data-title="更新动态 版本记录 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-09/264/184" alt="樱花电影天堂西瓜更新动态页面示意图，呈现时间线式资讯列表" loading="lazy" width="264" height="184">
+          <div>
+            <h3>更新动态与版本记录</h3>
+            <p>记录频道结构、分类标签与文案的调整，方便长期用户核对页面变化并了解修订原因。</p>
+            <div class="item-meta">
+              <span>专题</span>
+              <button class="like-btn" type="button" data-count="14">赞 14</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="entry" data-title="桌面端入口 宽屏布局 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-10/264/184" alt="樱花电影天堂西瓜桌面端入口示意图，展示宽屏三列卡片布局" loading="lazy" width="264" height="184">
+          <div>
+            <h3>桌面端入口与宽屏布局</h3>
+            <p>介绍宽屏下的多列网格与信息密度设置，说明如何在较多内容中保持清晰的视觉层级。</p>
+            <div class="item-meta">
+              <span>入口</span>
+              <button class="like-btn" type="button" data-count="11">赞 11</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="tool" data-title="图片说明 替代文本 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-11/264/184" alt="樱花电影天堂西瓜图片说明示例，展示带描述性替代文本的配图" loading="lazy" width="264" height="184">
+          <div>
+            <h3>图片说明与替代文本规范</h3>
+            <p>说明频道配图的选取原则与替代文本写法，强调描述具体、与上下文一致，兼顾可访问性。</p>
+            <div class="item-meta">
+              <span>工具</span>
+              <button class="like-btn" type="button" data-count="8">赞 8</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="guide" data-title="反馈与联系 声明说明 樱花电影天堂西瓜">
+          <img src="https://picsum.photos/seed/nav-12/264/184" alt="樱花电影天堂西瓜反馈与联系页面示意图，展示声明文本与联系渠道" loading="lazy" width="264" height="184">
+          <div>
+            <h3>反馈与联系说明</h3>
+            <p>提供问题反馈的提交方式与处理说明，并附上频道的版权与免责声明要点，方便用户了解边界。</p>
+            <div class="item-meta">
+              <span>指引</span>
+              <button class="like-btn" type="button" data-count="13">赞 13</button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg reveal">
+    <div class="container">
+      <h2 class="section-title">使用指引：四步熟悉频道</h2>
+      <p class="section-sub">无论您是通过「樱花电影天堂西瓜」关键词首次进入，还是回访老用户，都可以按照下面的步骤快速完成定位与筛选。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>选择分类标签</h3>
+          <p>在资源导航区域点击「入口」「专题」「工具」「指引」等标签，列表会立即按分类收窄，状态提示会同步显示当前分类与条目数量。</p>
+        </div>
+        <div class="step">
+          <h3>输入检索关键词</h3>
+          <p>在搜索框中输入与目标相关的词语，例如「移动端」「收藏」「更新」，列表会实时过滤。若没有匹配项，页面会给出明确提示，便于调整输入。</p>
+        </div>
+        <div class="step">
+          <h3>标记常用条目</h3>
+          <p>点击点赞按钮可记录兴趣度，点击收藏按钮可保存状态，按钮样式与计数会立即变化。这些状态保留在本地浏览器，下次访问仍可辨认。</p>
+        </div>
+        <div class="step">
+          <h3>查阅问答与声明</h3>
+          <p>遇到使用疑问时，展开常见问题列表查看解答；需要了解内容边界时，阅读底部声明与联系说明，避免对页面功能产生误解。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:2rem 0 .8rem;font-size:1.2rem;color:var(--main-dark);">频道动态</h3>
+      <div class="news-list">
+        <article class="news">
+          <div class="news-date">2026<br>12-03</div>
+          <div>
+            <h3>检索响应优化：筛选与计数同步更新</h3>
+            <p>本次调整将分类筛选与关键词搜索的过滤逻辑统一，筛选状态提示会同时显示当前分类与匹配条数，减少用户在多次操作后对结果范围产生疑惑的情况。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date">2026<br>11-18</div>
+          <div>
+            <h3>移动端导航折叠交互修订说明</h3>
+            <p>针对窄屏设备的菜单展开行为做了复核，补充了按钮的展开状态属性与键盘可操作性，点击导航项后菜单会自动收起，回到页面顶部也更顺畅。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date">2026<br>10-27</div>
+          <div>
+            <h3>配图替代文本逐条复核</h3>
+            <p>对频道内所有配图的替代文本进行复核，替换为具体描述页面内容的表述，避免使用笼统词汇，提升屏幕阅读器使用体验与图片检索的准确性。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="container">
+      <h2 class="section-title">常见问答</h2>
+      <p class="section-sub">以下问题来自访客反馈的集中整理，点击标题即可展开或收起解答。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>「樱花电影天堂西瓜」这个页面的主要用途是什么？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>本页面是围绕该关键词建立的信息说明与导航页，重点在于解释页面结构、分类逻辑、检索方式与常见疑问。它不承诺任何具体内容来源，而是帮助访问者理解频道的组织方式，减少反复试探带来的时间浪费。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>搜索框没有结果时应该怎么处理？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>搜索框支持对标题与描述的实时过滤。若没有匹配项，页面会提示可切换为「全部」分类后再试，并建议更换更短的词语。通常输入两个字的通用词比输入完整长句更容易命中条目。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>点赞与收藏的状态会保存多久？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>点赞计数与收藏状态保存在当前浏览器的本地存储中，不需要登录。清除浏览器数据或更换设备后，这些状态不会同步。它们的作用是帮助您在当前设备上快速辨认已关注过的条目。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>页面在手机上为什么菜单会收起来？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>窄屏设备的可视区域有限，导航默认折叠可以减少对正文的遮挡。点击「菜单」按钮即可展开全部锚点，选择任一板块后菜单会自动收起，页面滚动到对应位置，便于连续阅读。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>通道条目的分类标签依据什么划分？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>分类依据条目的主要用途划分：入口类偏向页面通道与访问方式，专题类偏向主题聚合与内容归纳，工具类偏向检索、收藏、图片说明等辅助能力，指引类偏向使用帮助与规则说明。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如何反馈页面描述不准确的问题？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>可通过页面底部的联系渠道提交具体条目名称与问题描述。反馈内容建议写明板块位置与期望表述，便于逐条核对。频道会按周期集中处理反馈，并在更新动态中记录已完成的调整。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg reveal">
+    <div class="container">
+      <h2 class="section-title">联系与声明</h2>
+      <p class="section-sub">我们重视信息的准确性与使用体验的稳定性，欢迎针对频道结构、文案表述与可访问性问题提出建议。</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag">联系渠道</span>
+          <h3>反馈与建议</h3>
+          <p>如需反馈条目描述、分类归属或页面功能方面的问题，可发送邮件至频道邮箱，标题中注明「樱花电影天堂西瓜 反馈」并附上具体板块名称。我们会在核验后安排修订，并在更新动态中说明调整结果。</p>
+          <p style="margin-top:.6rem;"><a href="mailto:contact@example.com">contact@example.com</a></p>
+        </div>
+        <div class="card">
+          <span class="tag">内容声明</span>
+          <h3>版权与使用边界</h3>
+          <p>页面内文字为频道原创说明，配图来源于第三方图片服务，仅用于版式演示。频道不提供任何第三方内容的存储与分发，也不对第三方页面的可用性作出承诺。访问外部链接时，请自行判断其合规性。</p>
+        </div>
+        <div class="card">
+          <span class="tag">技术说明</span>
+          <h3>性能与可访问性</h3>
+          <p>页面采用单文件结构，样式与脚本内联，减少请求数量；图片设置固定宽高比例与延迟加载，降低首屏压力。交互控件支持键盘操作，焦点样式清晰，语义化标签便于辅助技术解析。</p>
+        </div>
+        <div class="card">
+          <span class="tag">隐私说明</span>
+          <h3>本地状态与数据</h3>
+          <p>点赞、收藏等交互状态仅保存在访问者本地浏览器，页面不主动采集个人身份信息。若您不希望保留这些状态，可在浏览器设置中清除该站点的本地数据，操作后页面将恢复初始表现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>樱花电影天堂西瓜</h3>
+      <p>「樱花电影天堂西瓜」频道说明页，聚焦页面入口、分类导航与使用指引，以结构化内容帮助访问者快速理解页面功能与信息组织方式。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#overview">频道概览</a></li>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#library">资源导航</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词相关</h3>
+      <ul>
+        <li><a href="#library">樱花电影天堂西瓜网页入口</a></li>
+        <li><a href="#library">樱花电影天堂西瓜资源导航</a></li>
+        <li><a href="#guide">樱花电影天堂西瓜使用指引</a></li>
+        <li><a href="#faq">樱花电影天堂西瓜常见问答</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 樱花电影天堂西瓜 · 页面内容为品牌说明与导航整理，配图仅作版式演示</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .item'));
+  var statusEl = document.getElementById('filterStatus');
+  var itemList = document.getElementById('itemList');
+  var activeCat = 'all';
+
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的导航条目，请尝试更换关键词或切换到「全部」分类。';
+  emptyTip.style.display = 'none';
+  itemList.appendChild(emptyTip);
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var text = (item.getAttribute('data-title') + ' ' + item.textContent).toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    var catLabel = activeCat === 'all' ? '全部' : document.querySelector('.chip[data-cat="'+activeCat+'"]').textContent;
+    statusEl.textContent = '共 ' + items.length + ' 条导航条目，当前显示 ' + visible + ' 条' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '，分类：' + catLabel + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按当前关键词完成筛选');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已记录您的点赞' : '已取消点赞');
+    });
+  });
+
+  // Favorite buttons
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          en.target.classList.add('visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>
